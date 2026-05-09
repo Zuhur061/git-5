@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2 Landings</title>
+
+<style>
+
+/* =========================
+   LANDING ONE (TANK 500)
+========================= */
+
+.landing-one {
+    background: #0f0f0f;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+.landing-one * {
+    box-sizing: border-box;
+}
+
+.landing-one .header {
+    background: #111;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.landing-one .btn {
+    background: orange;
+    border: none;
+    padding: 10px;
+}
+
+.landing-one .hero {
+    position: relative;
+    padding: 60px 20px;
+}
+
+/* 👉 РАСМ ИНҶО */
+.landing-one .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url('IMAGE1.jpg') center/cover no-repeat;
+    opacity: 0.3;
+}
+
+.landing-one .hero-content {
+    position: relative;
+    max-width: 400px;
+}
+
+.landing-one .features {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+}
+
+.landing-one .card {
+    flex: 1;
+    background: #1a1a1a;
+    padding: 15px;
+}
+
+
+/* =========================
+   LANDING TWO (TANK 300)
+========================= */
+
+.landing-two {
+    background: #0e0e0e;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    padding-top: 40px;
+}
+
+.landing-two * {
+    box-sizing: border-box;
+}
+
+.landing-two .container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.landing-two .hero {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.landing-two .hero-left h1 {
+    font-size: 36px;
+}
+
+.landing-two .btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+}
+
+.landing-two .btn-main {
+    background: orange;
+    border: none;
+}
+
+.landing-two .btn-outline {
+    background: transparent;
+    border: 1px solid #555;
+    color: #fff;
+}
+
+/* 👉 РАСМ ИНҶО */
+.landing-two img {
+    width: 400px;
+}
+
+.landing-two .features {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.landing-two .feature {
+    flex: 1;
+    background: #1a1a1a;
+    padding: 10px;
+    text-align: center;
+}
+
+.landing-two .gallery {
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 10px;
+}
+
+.landing-two .gallery img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .landing-one .features {
+        flex-direction: column;
+    }
+
+    .landing-two .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .landing-two .features {
+        flex-direction: column;
+    }
+
+    .landing-two .gallery {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (max-width: 510px) {
+
+    .landing-two .gallery {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     LANDING ONE
+========================= -->
+<div class="landing-one">
+
+    <div class="header">
+        <div>TANK</div>
+        <button class="btn">Звонок</button>
+    </div>
+
+    <div class="hero">
+        <div class="hero-content">
+            <h1>TANK 500</h1>
+            <p>Осталось 5 авто</p>
+            <button class="btn">Получить</button>
+        </div>
+    </div>
+
+    <div class="features">
+        <div class="card">Дилер</div>
+        <div class="card">1 день</div>
+        <div class="card">В наличии</div>
+    </div>
+
+</div>
+
+
+<!-- =========================
+     LANDING TWO
+========================= -->
+<div class="landing-two">
+
+    <div class="container">
+
+        <div class="hero">
+
+            <div class="hero-left">
+                <h1>TANK 300</h1>
+                <p>Выгода до 450 000 ₽</p>
+
+                <button class="btn btn-main">Узнать цену</button>
+                <button class="btn btn-outline">Тест-драйв</button>
+                <button class="btn btn-outline">Кредит</button>
+            </div>
+
+            <div class="hero-right">
+                <img src="CAR.png" alt="">
+            </div>
+
+        </div>
+        <div class="features">
+            <div class="feature">В наличии</div>
+            <div class="feature">Сервис</div>
+            <div class="feature">Условия</div>
+            <div class="feature">0.01%</div>
+        </div>
+
+        <div class="gallery">
+            <img src="1.jpg">
+            <img src="2.jpg">
+            <img src="3.jpg">
+            <img src="4.jpg">
+            <img src="5.jpg">
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
